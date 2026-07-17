@@ -133,4 +133,4 @@ function showMenu() {
 
 }
 
-askPin();
+askPin();1234
